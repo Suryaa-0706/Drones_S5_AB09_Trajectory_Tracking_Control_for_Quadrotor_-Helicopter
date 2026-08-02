@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Replace with your university logo -->
-<img src=""C:\Users\Mahendra\Downloads\logo-branding-amrita-universiy-2024.jpeg"" alt="Amrita Vishwa Vidyapeetham" width="180"/>
+<img src="C:\Users\Mahendra\Downloads\logo-branding-amrita-universiy-2024.jpeg" alt="Amrita Vishwa Vidyapeetham" width="180"/>
 
 # Trajectory Tracking Control for a Quadrotor using Backstepping with Decoupled Quaternion Parametrization
 
