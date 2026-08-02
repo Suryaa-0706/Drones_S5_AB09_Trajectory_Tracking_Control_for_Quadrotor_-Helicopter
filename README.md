@@ -1,0 +1,2 @@
+# Drones_S5_AB09_Trajectory_Tracking_Control_for_Quadrotor_-Helicopter
+Trajectory tracking control for a quadrotor using backstepping and decoupled quaternion-based attitude parametrization.
