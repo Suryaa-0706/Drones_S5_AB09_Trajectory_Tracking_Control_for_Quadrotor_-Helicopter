@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Replace with your university logo -->
-<img src="docs/images/amrita_logo.png" alt="Amrita Vishwa Vidyapeetham" width="180"/>
+<img src=""C:\Users\Mahendra\Downloads\logo-branding-amrita-universiy-2024.jpeg"" alt="Amrita Vishwa Vidyapeetham" width="180"/>
 
 # Trajectory Tracking Control for a Quadrotor using Backstepping with Decoupled Quaternion Parametrization
 
@@ -16,9 +16,11 @@
 
 | Name | Roll Number | Email |
 |------|-------------|-------|
-| Your Name | CB.EN.U4CSEXXXX | yourmail@cb.students.amrita.edu |
-| Member 2 | CB.EN.U4CSEXXXX | email |
-| Member 3 | CB.EN.U4CSEXXXX | email |
+| Mula Venkata Surya Mahendra | U4AIE24033 | yourmail@cb.students.amrita.edu |
+| Kallam Prathep Reddy | U4AIE24027 | email |
+| Surabhi Saha | U4AIE24057 | email |
+| Chaitanya Nambiar | U4AIE24013 | email |
+| Anakha S | U4AIE24006 | email |
 
 ---
 
