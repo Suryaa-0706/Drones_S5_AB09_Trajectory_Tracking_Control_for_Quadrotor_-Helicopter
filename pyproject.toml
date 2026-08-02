@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "quadrotor-backstepping"
+version = "0.1.0"
+description = "Trajectory tracking control for a quadrotor using backstepping and decoupled quaternion parametrization"
+requires-python = ">=3.10"
+dependencies = []
+
+[tool.setuptools.packages.find]
+include = ["quadrotor*"]
