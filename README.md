@@ -16,11 +16,11 @@
 
 | Name | Roll Number | Email |
 |------|-------------|-------|
-| Mula Venkata Surya Mahendra | U4AIE24033 | yourmail@cb.students.amrita.edu |
-| Kallam Prathep Reddy | U4AIE24027 | email |
-| Surabhi Saha | U4AIE24057 | email |
-| Chaitanya Nambiar | U4AIE24013 | email |
-| Anakha S | U4AIE24006 | email |
+| Mula Venkata Surya Mahendra | CB.SC.U4AIE24033 | cb.sc.u4aie24033@cb.students.amrita.edu |
+| Kallam Prathep Reddy | CB.SC.U4AIE24027 | cb.sc.u4aie24027@cb.students.amrita.edu |
+| Surabhi Saha | CB.SC.U4AIE24057 | cb.sc.u4aie24057@cb.students.amrita.edu |
+| Chaitanya Nambiar | CB.SC.U4AIE24013 | cb.sc.u4aie24013@cb.students.amrita.edu |
+| Anakha S | CB.SC.U4AIE24006 | cb.sc.u4aie24006@cb.students.amrita.edu |
 
 ---
 
